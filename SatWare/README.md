@@ -11,12 +11,10 @@
 
 <p> 
 
-I am excited to announce that I have completed my 3 months of hardware design work as part of my position in HürSAT Satellite. I've learnt lots of new things and had so much fun.
+I am excited to announce that I have completed my three-month hardware design project as part of my role at HürSAT Satellite. It has been an incredible learning experience and a highly rewarding process.
 
-Firstly, I want to thank you Rick Hartley for his informative technical conferences, Dear Robert Feranec for udemy courses and Dear Mustafa Berk AYDOĞAN for his udemy course really helped me.
 
-<a href="https://github.com/hsencan03">Hüseyin Şencan</a>, Co-founder of <a href="https://ennygames.com/">enny Games</a>, sponsored all costs of the design. Thank you for supporting our dreams come true. Otherwise, it wouldn't be possible.
-
+I would like to extend my gratitude to Rick Hartley for his insightful technical conferences, and to <a href="https://www.linkedin.com/in/robfer/">Robert Feranec</a> and <a hreaf="https://www.linkedin.com/in/mustafaberkaydogan/">Mustafa Berk AYDOĞAN</a>, whose Udemy courses were immensely helpful to my development. A special thank you to <a href="https://www.linkedin.com/in/hsencan/">Hüseyin Şencan</a>, Co-founder of Enny Games, who generously sponsored the costs of this design. Thank you for helping make our dreams a reality—this project wouldn't have been possible without your support!
 
 </br> <i> This is a 6-Layer PCB designed in Altium </i>
 
@@ -26,9 +24,9 @@ Firstly, I want to thank you Rick Hartley for his informative technical conferen
 <!-- HAKKINDA -->
 
 <h4> About the Board: </h4> 
-<p> The 6-Layer control hardware has been designed for a satellite to be taken launch in a interstellar rocket to spy an unknown planet. 
-Our satellite has a high accuracy barometer to measure altitude and temperature, a GNSS module for gathering its location, IMU sensor for inertial measurement, live-video stream capability for recording the surface of the target planet and long range communication module for telemetry transfer.
-It has brushless motor drivers to control the descending velocity in the target atmosphere. There is also an SSD mount for massive data storage. </p>
+<p> The 6-layer control hardware was designed for a satellite intended for launch aboard an interstellar rocket to observe an unknown planet. Our satellite features a high-accuracy barometer to measure altitude and temperature, a GNSS module for localization, an IMU sensor for inertial measurement, live video streaming capabilities for surface recording, and a long-range communication module for telemetry transfer.
+  
+It utilizes brushless motor drivers to control descent velocity within the target atmosphere and includes an SSD mount for massive data storage. </p>
 
 </br>
 
@@ -40,17 +38,17 @@ It has brushless motor drivers to control the descending velocity in the target 
 
 <h4> Hardware Specs: </h4> 
 - 240MHz dual-core MCU (32-bit) </br>
-- 8mb SRAM capacity </br>
+- 8MB SRAM capacity </br>
 - USB programming interface </br>
 - 802.11.b/g/n WiFi capability </br>
 - Bluetooth interface capability </br>
-- Micro SD Card interface (SPI) </br>
+- MicroSD Card interface (SPI) </br>
 - Advanced IMU sensor (4ms latency) </br>
 - High accuracy barometer for altitude measurements </br>
 - 14-bit 4 channel ADC </br>
 - 4 channel PWM output terminals </br>
 - 5A load switch circuit driven by D-Latch </br>
-- 3.3VDC and 5VDC outputs </br>
+- 3.3V and 5.0V outputs </br>
 - Buzzer for human interface </br>
 
 </br>
