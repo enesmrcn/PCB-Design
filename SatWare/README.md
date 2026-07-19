@@ -14,7 +14,7 @@
 I am excited to announce that I have completed my three-month hardware design project as part of my role at HürSAT Satellite. It has been an incredible learning experience and a highly rewarding process.
 
 
-I would like to extend my gratitude to Rick Hartley for his insightful technical conferences, and to <a href="https://www.linkedin.com/in/robfer/">Robert Feranec</a> and <a hreaf="https://www.linkedin.com/in/mustafaberkaydogan/">Mustafa Berk AYDOĞAN</a>, whose Udemy courses were immensely helpful to my development. A special thank you to <a href="https://www.linkedin.com/in/hsencan/">Hüseyin Şencan</a>, Co-founder of Enny Games, who generously sponsored the costs of this design. Thank you for helping make our dreams a reality—this project wouldn't have been possible without your support!
+I would like to extend my gratitude to Rick Hartley for his insightful technical conferences, and to <a href="https://www.linkedin.com/in/robfer/">Robert Feranec</a> and <a href="https://www.linkedin.com/in/mustafaberkaydogan/">Mustafa Berk AYDOĞAN</a>, whose Udemy courses were immensely helpful to my development. A special thank you to <a href="https://www.linkedin.com/in/hsencan/">Hüseyin Şencan</a>, Co-founder of Enny Games, who generously sponsored the costs of this design. Thank you for helping make our dreams a reality—this project wouldn't have been possible without your support!
 
 </br> <i> This is a 6-Layer PCB designed in Altium </i>
 
